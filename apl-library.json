@@ -1,0 +1,20 @@
+{
+  "name": "mrivis",
+  "package": "mrivis",
+  "version": "1.0.0",
+  "title": "مكتبة mrivis — مكتبة mrivis للغة APL للغة APL",
+  "description": "مكتبة mrivis للغة APL. كلمات عربية للغة APL تلف حزمة mrivis.",
+  "entry": "mrivis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mrivis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mrivis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mrivis"
+}
