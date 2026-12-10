@@ -3,7 +3,7 @@
  "package": "mrivis",
  "version": "1.0.0",
  "title": "مكتبة mrivis للغة APL",
- "description": "مكتبة mrivis للغة APL. كلمات عربية للغة APL تلف حزمة mrivis.",
+ "description": "عرض صور التصوير الطبي بأسماء عربية: اختيار المقاطع وتعدّدها.",
  "entry": "mrivis_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
